@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+npm-debug.log*
+.yarn*
+
+# BrasilAPI build artifacts
+BrasilAPI/.next/
+BrasilAPI/node_modules/
+BrasilAPI/.turbo/
+# Strip large binary assets from vendored BrasilAPI snapshot
+BrasilAPI/public/*.png
+BrasilAPI/public/*.ico
+BrasilAPI/public/*.ai

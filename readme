@@ -1,1 +1,24 @@
-.
+# MCP API Servers
+
+This repository hosts Model Context Protocol (MCP) servers that wrap public APIs.
+
+## Conteúdo
+- `BrasilAPI/`: snapshot do repositório [BrasilAPI](https://github.com/BrasilAPI/BrasilAPI) utilizado como referência de documentação.
+  - Imagens e outros ativos binários grandes foram removidos para manter o repositório leve. Consulte o repositório oficial caso precise desses arquivos.
+- `servers/brasilapi/`: servidor MCP que expõe os endpoints documentados pela BrasilAPI como ferramentas MCP.
+
+## Instalação rápida (Linux)
+Execute o script a partir da raiz do repositório para preparar o servidor MCP:
+```bash
+./scripts/install-brasilapi-mcp.sh
+```
+Ele garante a presença do Node.js (>= 18) utilizando NVM quando necessário e instala as dependências do projeto `servers/brasilapi`.
+
+## Como utilizar o servidor BrasilAPI
+1. Inicie o servidor (STDIO):
+   ```bash
+   npm start --prefix servers/brasilapi
+   ```
+2. Conecte-se via um cliente MCP compatível (por exemplo, o `mcp` CLI) e chame as ferramentas disponíveis.
+
+As descrições e parâmetros das ferramentas são construídos automaticamente a partir dos arquivos de documentação presentes em `BrasilAPI/pages/docs/doc`.
